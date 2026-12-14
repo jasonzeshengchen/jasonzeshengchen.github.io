@@ -27,6 +27,7 @@ These range from expository to teaching to research notes. They have not been ch
 
 
 ### Set Theory
+- [Ground model definability without choice](Ground_model_definability_without_choice.pdf)
 - [Countable ordinal-definable set in Cohen extension to L only contains ordinal-definable elements, uniformly](cohen_countable_od_rewritten_v2.pdf) -- (Entirely by GPT-6. Answers [this MO question](https://mathoverflow.net/questions/244971/cohens-model-yet-again))
 - [Second-Order Constructibility and HOD Without AC](second_order_constructibility_hod_lecture_note.pdf)
 - [Introduction to Inaccessible Cardinals](intro_to_inaccessibility.pdf)
