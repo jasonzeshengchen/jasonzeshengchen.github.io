@@ -55,11 +55,13 @@ A fun tidbit in closing: you can find an interview with David Blackwell, in whic
 
 The argument above gives us a pair of complementary analytic sets, and to conclude that they are Borel we have appealed to Suslin's theorem. It turns out that we can get the Borel separation theorem directly from the very same game, by paying closer attention to the fact that the outcome is decided after finitely many moves.
 
-> **Lemma.** Let $P\subseteq{}^\omega\omega\times{}^\omega\omega$ be clopen. Then the set
->
-> $$\partial P:=\{z\in{}^\omega\omega\mid I\text{ has a winning strategy in }G(P_z)\}$$
->
-> is Borel.
+**Lemma.** Let $P\subseteq{}^\omega\omega\times{}^\omega\omega$ be clopen. Then the set
+
+$
+\partial P:=\{z\in{}^\omega\omega\mid I\text{ has a winning strategy in }G(P_z)\}
+$
+
+is Borel.
 
 Here $G(P_z)$ is the usual Gale-Stewart game in which the players alternately play natural numbers to produce $y\in{}^\omega\omega$, with $I$ winning iff $(z,y)\in P$.
 
