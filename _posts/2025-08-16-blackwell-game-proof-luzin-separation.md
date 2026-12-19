@@ -57,9 +57,9 @@ The argument above gives us a pair of complementary analytic sets, and to conclu
 
 **Lemma.** Let $P\subseteq{}^\omega\omega\times{}^\omega\omega$ be clopen. Then the set
 
-$
+$$
 \partial P:=\{z\in{}^\omega\omega\mid I\text{ has a winning strategy in }G(P_z)\}
-$
+$$
 
 is Borel.
 
